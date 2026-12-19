@@ -8,8 +8,6 @@ the things I wished existed while designing. Based in Argentina 🇦🇷
 ## 🎨 Design tools
 
 - **[glypher](https://github.com/legenki/glypher)**: browser font editor with procedural nodes and variable fonts
-- **[grafema](https://github.com/legenki/grafema)**: geometry design studio with three creative workspaces
-- **[ritmo](https://github.com/legenki/ritmo)**: generative graphics studio on p5.js
 - **[martes](https://github.com/legenki/martes)**: local design canvas with 34 SVG generators and a texture browser
 
 ## 🧩 Figma
