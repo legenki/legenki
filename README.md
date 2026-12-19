@@ -3,8 +3,6 @@
 UI/UX designer who codes. I make **design tools, browser extensions and Figma plugins**,
 the things I wished existed while designing. Based in Argentina 🇦🇷
 
-🌐 [legenki.com](https://legenki.com) · 🐦 [@legenki](https://x.com/legenki)
-
 ## 🎨 Design tools
 
 - **[glypher](https://github.com/legenki/glypher)**: browser font editor with procedural nodes and variable fonts
